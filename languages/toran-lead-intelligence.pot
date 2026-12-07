@@ -1,0 +1,708 @@
+# Copyright (C) 2026 Toran
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Toran - WhatsApp Chat Button, AI Chat Widget & Lead Capture 1.1.4\n"
+"Report-Msgid-Bugs-To: https://toranhq.com/support\n"
+"POT-Creation-Date: 2026-11-23 22:20+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: toran-lead-intelligence\n"
+"X-Generator: toran/make-pot.py\n"
+"Language-Team: \n"
+
+#: includes/class-toran-settings.php:1068
+msgid "10 Agents (Seats)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1054
+msgid "2 AI conversations/day - lead capture and channel buttons never pause"
+msgstr ""
+
+#: includes/class-toran-settings.php:1053
+msgid "2 Agents (Round-Robin)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1086
+msgid "2,000 AI Conversations / Month"
+msgstr ""
+
+#: includes/class-toran-settings.php:1085
+msgid "25 Agents (Seats)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1014
+msgid "30-day money-back guarantee • Cancel anytime • No hidden fees • No impression cap"
+msgstr ""
+
+#: includes/class-toran-settings.php:1069
+msgid "500 AI Conversations / Month"
+msgstr ""
+
+#: includes/class-toran-settings.php:786
+msgid "<strong>AI Concierge</strong> - your widget answers visitor questions automatically using your knowledge base (2 AI conversations/day; lead capture never pauses)"
+msgstr ""
+
+#: includes/class-toran-settings.php:787
+msgid "<strong>Multi-agent round-robin routing</strong> - leads rotate fairly between your team (2 agents)"
+msgstr ""
+
+#: includes/class-toran-settings.php:788
+msgid "<strong>Working hours scheduling</strong> - show different options outside business hours"
+msgstr ""
+
+#: includes/class-toran-settings.php:783
+msgid "A free Toran account also adds:"
+msgstr ""
+
+#: includes/class-toran-settings.php:1072
+msgid "AI Copywriter (CTA Generation)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1070
+msgid "AI Onboarding Pipeline"
+msgstr ""
+
+#: includes/class-toran-settings.php:427
+msgid "Account"
+msgstr ""
+
+#: includes/class-toran-settings.php:1065
+msgid "Add AI. Scale your team."
+msgstr ""
+
+#: includes/class-toran-analytics.php:235
+msgid "Add Company-Level Analytics"
+msgstr ""
+
+#: includes/class-toran-settings.php:361
+msgid "Add multi-agent routing, AI Concierge, and the Telegram channel with a free <strong>Toran account</strong>"
+msgstr ""
+
+#: includes/class-toran-review-ask.php:332
+msgid "Already did, or no thanks"
+msgstr ""
+
+#: includes/class-toran-settings.php:42
+#: includes/class-toran-settings.php:572
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-toran-woocommerce.php:86
+msgid "Ask about this product"
+msgstr ""
+
+#: includes/class-toran-settings.php:534
+msgid "Before you switch this on, read what it sends."
+msgstr ""
+
+#: includes/class-toran-settings.php:594
+msgid "Bottom Left"
+msgstr ""
+
+#: includes/class-toran-settings.php:593
+msgid "Bottom Right"
+msgstr ""
+
+#: includes/class-toran-settings.php:609
+msgid "Bubble Text"
+msgstr ""
+
+#: includes/class-toran-settings.php:1081
+msgid "Business"
+msgstr ""
+
+#: includes/class-toran-analytics.php:229
+msgid "CTR"
+msgstr ""
+
+#: includes/class-toran-settings.php:621
+msgid "Call-to-Action Button"
+msgstr ""
+
+#: includes/class-toran-settings.php:43
+#: includes/class-toran-settings.php:708
+msgid "Channels"
+msgstr ""
+
+#: includes/class-toran-settings.php:1071
+msgid "Chat Logs Dashboard"
+msgstr ""
+
+#: includes/class-toran-woocommerce.php:106
+msgid "Chat with us"
+msgstr ""
+
+#: includes/class-toran-settings.php:583
+msgid "Choose a color that matches your brand."
+msgstr ""
+
+#: includes/class-toran-analytics.php:225
+msgid "Clicks"
+msgstr ""
+
+#: includes/class-toran-settings.php:356
+msgid "Configure agents, channels, and advanced routing in your <strong>Toran Control Center</strong>"
+msgstr ""
+
+#: includes/class-toran-settings.php:713
+msgid "Configure where visitors can reach you. Each field you fill in becomes available in the widget - fill any combination, leave blank to skip."
+msgstr ""
+
+#: includes/class-toran-settings.php:485
+msgid "Connect"
+msgstr ""
+
+#: includes/class-toran-settings.php:475
+msgid "Connect Account"
+msgstr ""
+
+#: includes/class-toran-analytics.php:236
+msgid "Connect a Toran account to surface the company behind visits from identifiable company networks and track ROI - these run on Toran's servers via the company-enrichment service."
+msgstr ""
+
+#: includes/class-toran-settings.php:440
+msgid "Connected - <strong>%s</strong> plan"
+msgstr ""
+
+#: includes/class-toran-settings.php:1173
+msgid "Connected! Plan: %s"
+msgstr ""
+
+#: includes/class-toran-settings.php:1160
+msgid "Connection failed. Please try again."
+msgstr ""
+
+#: includes/class-toran-settings.php:886
+msgid "Control device type viewport rendering thresholds."
+msgstr ""
+
+#: includes/class-toran-settings.php:865
+msgid "Control which page types show the widget."
+msgstr ""
+
+#: includes/class-toran-settings.php:109
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-toran-settings.php:464
+msgid "Create Free Account"
+msgstr ""
+
+#: includes/class-toran-settings.php:794
+msgid "Create Free Account - No Credit Card"
+msgstr ""
+
+#: includes/class-toran-settings.php:363
+msgid "Create Free Account →"
+msgstr ""
+
+#: includes/class-toran-settings.php:491
+msgid "Create free account →"
+msgstr ""
+
+#: includes/class-toran-settings.php:489
+msgid "Created a Toran account? Click Connect to link it. Your Widget ID is pre-filled."
+msgstr ""
+
+#: includes/class-toran-settings.php:984
+msgid "Current Plan"
+msgstr ""
+
+#: includes/class-toran-settings.php:870
+msgid "Device Visibility"
+msgstr ""
+
+#: includes/class-toran-settings.php:498
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-toran-settings.php:1210
+msgid "Disconnected."
+msgstr ""
+
+#: includes/class-toran-settings.php:1090
+msgid "Document & PDF Intelligence"
+msgstr ""
+
+#: includes/class-toran-settings.php:666
+msgid "Email"
+msgstr ""
+
+#: includes/class-toran-settings.php:110
+msgid "Error occurred"
+msgstr ""
+
+#: includes/class-toran-settings.php:1091
+msgid "Everything in Pro"
+msgstr ""
+
+#: includes/class-toran-settings.php:1051
+msgid "Everything you need to get started."
+msgstr ""
+
+#: includes/class-toran-settings.php:1049
+msgid "Free"
+msgstr ""
+
+#: includes/class-toran-settings.php:699
+msgid "Free with account - Google/Microsoft OAuth"
+msgstr ""
+
+#: includes/class-toran-settings.php:697
+msgid "Free with account - bot token + dashboard"
+msgstr ""
+
+#: includes/class-toran-settings.php:700
+msgid "Free with account - configure in dashboard"
+msgstr ""
+
+#: includes/class-toran-settings.php:41
+msgid "General"
+msgstr ""
+
+#: includes/class-toran-settings.php:1087
+msgid "Geo-Routing (By Country / Region)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1083
+msgid "Geo-routing, lead intelligence & ROI tracking."
+msgstr ""
+
+#: includes/class-toran-settings.php:989
+msgid "Get Started Free"
+msgstr ""
+
+#: includes/class-toran-settings.php:637
+#: includes/class-toran-widget.php:213
+msgid "Get in touch"
+msgstr ""
+
+#: includes/class-toran-woocommerce.php:99
+msgid "Have questions before checkout?"
+msgstr ""
+
+#: includes/class-toran-settings.php:851
+msgid "Homepage"
+msgstr ""
+
+#: includes/class-toran-review-ask.php:322
+msgid "If it is bringing you conversations you would otherwise have missed, a short review on WordPress.org helps other small businesses find it."
+msgstr ""
+
+#: includes/class-toran-analytics.php:221
+msgid "Impressions"
+msgstr ""
+
+#: includes/class-toran-settings.php:662
+msgid "Include country code, e.g. +44 7700 900000"
+msgstr ""
+
+#: includes/class-toran-settings.php:678
+msgid "Include country code. Mobile visitors can call with one tap."
+msgstr ""
+
+#: includes/class-toran-settings.php:1073
+msgid "Knowledge Base Editor"
+msgstr ""
+
+#: includes/class-toran-analytics.php:217
+msgid "Last 30 Days Activity"
+msgstr ""
+
+#: includes/class-toran-settings.php:1089
+msgid "Lead Intelligence - Company Behind the Visit (identifiable company networks)"
+msgstr ""
+
+#: includes/class-toran-review-ask.php:326
+msgid "Leave a review"
+msgstr ""
+
+#: includes/class-toran-settings.php:1017
+msgid "Local Currency Pricing:"
+msgstr ""
+
+#: includes/class-toran-settings.php:958
+msgid "MOST POPULAR"
+msgstr ""
+
+#: includes/class-toran-settings.php:816
+msgid "Manage Channels in Dashboard →"
+msgstr ""
+
+#: includes/class-toran-review-ask.php:329
+msgid "Maybe later"
+msgstr ""
+
+#: includes/class-toran-settings.php:766
+msgid "More channels and smart features with a Toran account"
+msgstr ""
+
+#: includes/class-toran-settings.php:615
+msgid "Need help?"
+msgstr ""
+
+#: includes/class-toran-settings.php:1056
+msgid "No Impression Cap"
+msgstr ""
+
+#: includes/class-toran-settings.php:1152
+msgid "No Toran account linked yet. Create a free account using the link above, then click Connect."
+msgstr ""
+
+#: includes/class-toran-settings.php:757
+msgid "No channels configured yet, so visitors do not see the chat. Fill in any of the fields above and save to make it appear."
+msgstr ""
+
+#: includes/class-toran-settings.php:466
+msgid "No credit card required"
+msgstr ""
+
+#: includes/class-toran-settings.php:455
+msgid "Not connected"
+msgstr ""
+
+#: includes/class-toran-settings.php:926
+msgid "Nothing on this screen takes payment. Prices and availability are on the Toran pricing page."
+msgstr ""
+
+#: includes/class-toran-settings.php:675
+msgid "One-tap call on mobile"
+msgstr ""
+
+#: includes/class-toran-settings.php:358
+msgid "Open Control Center →"
+msgstr ""
+
+#: includes/class-toran-settings.php:449
+msgid "Open Dashboard"
+msgstr ""
+
+#: includes/class-toran-settings.php:659
+msgid "Opens a WhatsApp chat with your number"
+msgstr ""
+
+#: includes/class-toran-settings.php:683
+msgid "Opens a pre-filled text message"
+msgstr ""
+
+#: includes/class-toran-settings.php:667
+msgid "Opens the visitor's email client"
+msgstr ""
+
+#: includes/class-toran-settings.php:852
+msgid "Pages"
+msgstr ""
+
+#: includes/class-toran-settings.php:695
+msgid "Paid plan - OAuth + agent routing"
+msgstr ""
+
+#: includes/class-toran-settings.php:698
+msgid "Paid plan - Page connection"
+msgstr ""
+
+#: includes/class-toran-settings.php:696
+msgid "Paid plan - bot token + dashboard"
+msgstr ""
+
+#: includes/class-toran-settings.php:1013
+msgid "Paid plans include:"
+msgstr ""
+
+#: includes/class-toran-settings.php:531
+msgid "Paste your API key from the Toran dashboard (Settings → API Keys) to match completed orders back to the conversations that produced them, on your ROI dashboard."
+msgstr ""
+
+#: includes/class-toran-settings.php:1093
+msgid "Perfect for: Established teams & agencies."
+msgstr ""
+
+#: includes/class-toran-settings.php:1076
+msgid "Perfect for: Growing teams of up to 10 people."
+msgstr ""
+
+#: includes/class-toran-settings.php:1059
+msgid "Perfect for: Solopreneurs & early-stage businesses."
+msgstr ""
+
+#: includes/class-toran-settings.php:1126
+#: includes/class-toran-settings.php:1194
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-toran-settings.php:674
+msgid "Phone"
+msgstr ""
+
+#: includes/class-toran-settings.php:45
+#: includes/class-toran-settings.php:925
+msgid "Plans"
+msgstr ""
+
+#: includes/class-toran-settings.php:111
+msgid "Please enter an API key."
+msgstr ""
+
+#: includes/class-toran-settings.php:1140
+msgid "Please enter your Widget ID."
+msgstr ""
+
+#: includes/class-toran-settings.php:588
+msgid "Position"
+msgstr ""
+
+#: includes/class-toran-settings.php:853
+msgid "Posts (Articles, Blogs)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1018
+msgid "Prices are automatically lower in India, Brazil, Turkey, and 50+ other countries - no coupon codes needed."
+msgstr ""
+
+#: includes/class-toran-settings.php:1063
+msgid "Pro"
+msgstr ""
+
+#: includes/class-toran-settings.php:1088
+msgid "ROI Dashboard (Revenue Tracking)"
+msgstr ""
+
+#: includes/class-toran-settings.php:1077
+msgid "Reduced local prices detected automatically."
+msgstr ""
+
+#: includes/class-toran-settings.php:1094
+msgid "Regional discounts available in 50+ countries."
+msgstr ""
+
+#: includes/class-toran-settings.php:521
+msgid "Revenue Tracking"
+msgstr ""
+
+#: includes/class-toran-settings.php:230
+msgid "Revenue key checked: it belongs to your Toran account %s."
+msgstr ""
+
+#: includes/class-toran-settings.php:228
+msgid "Revenue key checked: it belongs to your Toran account."
+msgstr ""
+
+#: includes/class-toran-settings.php:539
+msgid "Revenue tracking is on. Completed WooCommerce orders send customer and order details to Toran, as described above. Clear this field to switch it off."
+msgstr ""
+
+#: includes/class-toran-review-ask.php:380
+msgid "Review on WordPress.org"
+msgstr ""
+
+#: includes/class-toran-settings.php:1074
+msgid "Round-Robin Routing"
+msgstr ""
+
+#: includes/class-toran-settings.php:682
+msgid "SMS"
+msgstr ""
+
+#: includes/class-toran-settings.php:743
+msgid "Save Channels"
+msgstr ""
+
+#: includes/class-toran-settings.php:236
+msgid "Saved, but we could not reach Toran to check this key just now. If orders do not appear, clear this field and save, then paste the key again to check it."
+msgstr ""
+
+#: includes/class-toran-settings.php:1055
+msgid "Schedule & Working Hours"
+msgstr ""
+
+#: includes/class-toran-settings.php:997
+msgid "See %s on the pricing page"
+msgstr ""
+
+#: includes/class-toran-analytics.php:238
+msgid "See Toran Plans"
+msgstr ""
+
+#: includes/class-toran-settings.php:899
+msgid "Show \"Ask about this product\" button on product pages"
+msgstr ""
+
+#: includes/class-toran-settings.php:847
+msgid "Show On"
+msgstr ""
+
+#: includes/class-toran-settings.php:629
+msgid "Show call-to-action text on the button"
+msgstr ""
+
+#: includes/class-toran-settings.php:906
+msgid "Show inquiry button on cart page (reduces abandonment)"
+msgstr ""
+
+#: includes/class-toran-settings.php:877
+msgid "Show on Desktop"
+msgstr ""
+
+#: includes/class-toran-settings.php:884
+msgid "Show on Mobile"
+msgstr ""
+
+#: includes/class-toran-settings.php:555
+msgid "Show widget on your website"
+msgstr ""
+
+#: includes/class-toran-settings.php:433
+msgid "Status"
+msgstr ""
+
+#: includes/class-toran-settings.php:1057
+msgid "Streaming AI Responses"
+msgstr ""
+
+#: includes/class-toran-settings.php:616
+msgid "Text shown next to the widget icon. Leave empty to show icon only."
+msgstr ""
+
+#: includes/class-toran-settings.php:234
+msgid "That API key was not recognised. Copy it again from the Toran dashboard (Settings → API Keys). The key was not changed."
+msgstr ""
+
+#: includes/class-toran-settings.php:942
+msgid "The free plan needs a Toran account. <a href=\"%s\" target=\"_blank\">Create your free account</a> to use it today."
+msgstr ""
+
+#: includes/class-toran-settings.php:458
+msgid "The widget works immediately - no account needed. A free Toran account ($0) adds AI auto-replies, multi-agent round-robin routing, the Telegram channel, and working hours. Slack, Discord, and Messenger are on paid plans."
+msgstr ""
+
+#: includes/class-toran-settings.php:768
+msgid "These channels and features run on Toran's servers. They require an account because they need OAuth flows, AI processing, or team coordination that the WordPress plugin cannot do on its own."
+msgstr ""
+
+#: includes/class-toran-settings.php:1155
+msgid "This Widget ID is registered to a different site. Please use the Widget ID from your Toran dashboard for this site."
+msgstr ""
+
+#: includes/class-toran-settings.php:596
+msgid "Top Left"
+msgstr ""
+
+#: includes/class-toran-settings.php:595
+msgid "Top Right"
+msgstr ""
+
+#: includes/class-toran-review-ask.php:307
+msgid "Toran"
+msgstr ""
+
+#: includes/class-toran-settings.php:73
+msgid "Toran Chat"
+msgstr ""
+
+#: includes/class-toran-settings.php:72
+msgid "Toran Chat Settings"
+msgstr ""
+
+#: includes/class-toran-settings.php:631
+msgid "Uncheck for an icon-only button with no text label."
+msgstr ""
+
+#: includes/class-toran-settings.php:557
+msgid "Uncheck to temporarily hide the widget without losing your settings."
+msgstr ""
+
+#: includes/class-toran-settings.php:44
+#: includes/class-toran-settings.php:842
+msgid "Visibility"
+msgstr ""
+
+#: includes/class-toran-settings.php:670
+msgid "Visitors tap to email you directly - no form, no friction."
+msgstr ""
+
+#: includes/class-toran-settings.php:658
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/class-toran-settings.php:535
+msgid "While this field is empty nothing happens: no field is added to your checkout, nothing is read from a visitor's browser, and no order data leaves your site. Once a key is saved, a hidden field on your checkout records the visitor ID the widget keeps in that visitor's own browser, and every order that reaches the status \"completed\" sends the billing email address, the billing first and last name, the order total, the currency, the WooCommerce order ID and that visitor ID to Toran. That is your customers' personal data, so cover it in your own privacy notice and make sure you have a lawful basis for it."
+msgstr ""
+
+#: includes/class-toran-settings.php:548
+msgid "Widget"
+msgstr ""
+
+#: includes/class-toran-settings.php:577
+msgid "Widget Color"
+msgstr ""
+
+#: includes/class-toran-settings.php:507
+msgid "Widget ID"
+msgstr ""
+
+#: includes/class-toran-settings.php:1145
+msgid "Widget ID not found. Please check your Toran dashboard and try again."
+msgstr ""
+
+#: includes/class-toran-settings.php:751
+msgid "Widget is offering visitors: <strong>%s</strong>."
+msgstr ""
+
+#: toran-lead-intelligence.php:482
+msgid "Widget settings synced to CDN successfully."
+msgstr ""
+
+#: toran-lead-intelligence.php:472
+msgid "Widget sync failed - your widget still works but may show stale settings until the next successful sync. Error: %s"
+msgstr ""
+
+#: includes/class-toran-settings.php:892
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-toran-settings.php:686
+msgid "Works on all mobile devices. Opens the native SMS app."
+msgstr ""
+
+#: includes/class-toran-settings.php:956
+msgid "YOUR PLAN"
+msgstr ""
+
+#: includes/class-toran-settings.php:826
+msgid "You also have local fallback channel(s) configured: <strong>%s</strong>. These are used only if your account&#8217;s channels are not set up."
+msgstr ""
+
+#: includes/class-toran-settings.php:308
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/class-toran-review-ask.php:350
+msgid "You do not have sufficient permissions to do that."
+msgstr ""
+
+#: includes/class-toran-settings.php:933
+msgid "You're currently on the <strong>%1$s</strong> plan. To see your account, visit your <a href=\"%2$s\" target=\"_blank\">Toran dashboard</a>."
+msgstr ""
+
+#: includes/class-toran-settings.php:807
+msgid "You're on the <strong>%s</strong> plan. Add and manage channels in your Toran dashboard - changes apply automatically."
+msgstr ""
+
+#: includes/class-toran-review-ask.php:318
+msgid "Your Toran widget has now been shown to visitors on %d separate days."
+msgstr ""
+
+#: includes/class-toran-settings.php:496
+msgid "Your account is connected. To reconnect with a different Widget ID, disconnect first."
+msgstr ""
+
+#: includes/class-toran-settings.php:513
+msgid "Your unique widget identifier. Read-only."
+msgstr ""
+
+#: includes/class-toran-settings.php:445
+msgid "Your widget is synced with your Toran account. Plan features update automatically."
+msgstr ""
+
